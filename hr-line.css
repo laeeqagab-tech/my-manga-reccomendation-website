@@ -1,0 +1,111 @@
+.sparkle-line{
+      border: none;
+      height: 3px;
+      background: linear-gradient(to
+      right,transparent, #da9ab0, transparent);
+      position: relative;
+      margin: 60px 0;
+      overflow: visible;
+     }
+
+     .sparkle-line::before,
+     .sparkle-line::after{
+      content: "";
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background: #fff;
+      box-shadow: 0 0 10px #e93790, 0 0 20px #ff4da6;
+      border-radius: 50%;
+      top: -4px;
+      animation: sparkleMove 2.5s infinite linear;
+     }
+
+     @keyframes sparkleMove{
+      0% {
+        left: 0%;
+        opacity: 0;
+        transform: scale(0.5);
+      }
+
+      50% {
+        opacity: 1;
+        transform: scale(1.2);
+      }
+
+      100%{
+        left: 100%;
+        opacity: 0;
+        transform: scale(0.5);
+      }
+     }
+
+     .sparkle-line::before {
+      animation-delay: 0s;
+     }
+
+     .sparkle-line::after {
+      animation-delay: 1.2
+     }
+
+     hr{
+      margin-bottom: 50px;
+     }
+
+     .sparkle-line1{
+
+      position: relative;
+      margin: 6px 0;
+     }
+
+     .sparkle-line1 span {
+      position: absolute;
+      font-size: 1.2rem;
+      color: white;
+      text-shadow: 
+      0 0 5px white,
+      0 0 10px #38041e;
+
+      animation: sparkle 3s infinite;
+     }
+
+     .sparkle-line1 span:nth-child(1) {
+      left: 10%;
+      animation-delay: 0s;
+     }
+
+     .sparkle-line1 span:nth-child(2) {
+      left: 30%;
+      animation-delay: .7s;
+     }
+
+     .sparkle-line1 span:nth-child(3) {
+      left: 50%;
+      animation-delay: 1.4s;
+     }
+
+     .sparkle-line1 span:nth-child(4) {
+      left: 70%;
+      animation-delay: 2s;
+     }
+
+     .sparkle-line1 span:nth-child(5) {
+      left: 90%;
+      animation-delay: 2.7s;
+     }
+
+     .sparkle-line1 span::before{
+      content: "\2726";
+     }
+
+     @keyframes sparkle {
+      0%, 100% {
+      opacity: 0;
+      transform: translateY(0) scale(0.5);
+      }
+
+      50% {
+        opacity: 1;
+        transform: translateY(-10px) scale(1.4);
+      }
+     }

@@ -1,0 +1,201 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/*
+body {
+  height: 2000px;
+}
+*/
+
+/*img {
+  width: 50px;
+}
+*/
+
+article {
+  display: flex;
+  flex-direction: column;
+  /* width: fit-content;*/
+  /* height: 100vh;*/
+}
+
+h2 {
+  text-align: center;
+  font-family: "cu";
+  font-size: xx-large;
+  font-style: italic;
+  font-weight: 900;
+  font-size: clamp(2rem, 3.6vw, 4rem);
+}
+
+h3 {
+  margin-top: 0;
+  text-align: center;
+  font-family: "kurale";
+  font-size: clamp(1.1rem, 2vw, 2.5rem);
+}
+
+
+.image-content {
+  display: flex;
+}
+
+.manga-cover {
+  border-width: 4px;
+  border-style: solid;
+  border-image: linear-gradient(to right,
+      #A4133C, #800F2F, #590D22) 1;
+  object-fit: cover;
+  width: clamp(200px, 30vw, 500px);
+  margin-right: 50px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.content-text {
+  font-size: clamp(1rem, 1.6vw, 1.8rem);
+  font-family: "gabriela";
+  color: #590D22;
+}
+
+.summary {
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  max-height: 150px;
+}
+
+.genre{
+  overflow-wrap: anywhere;
+}
+
+
+/*character card*/
+
+.character-image {
+  width: clamp(150px, 15vw, 300px);
+  height: clamp(150px, 15vw, 300px);
+  object-fit: cover;
+  display: block;
+}
+
+.kaleid{
+  object-position: top;
+}
+
+.figures {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+summary {
+  list-style: none;
+}
+
+.card {
+  font-size: clamp(1rem, 1.5vw, 2rem);
+  box-shadow: 3px -2px 14px 0px #9f1c49;
+  cursor: pointer;
+}
+
+.card[open] {
+  border: 1px solid rgb(211, 25, 149);
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  width: clamp(170px, 15vw, 350px);
+  /* background-color: #dd7799ee;*/
+  background: linear-gradient(to right, #de8380, #e2bdaf);
+  color: #5b1b3d;
+  font-family: "new";
+  font-weight: 600;
+  font-style: italic;
+}
+
+.card[open] summary {
+  width: 100%;
+
+}
+
+.card[open] img {
+  width: 100%;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+
+h4 {
+  margin-top: 3px;
+}
+
+.character-ul {
+  margin: 0;
+  padding-left: 16px;
+}
+
+
+@font-face {
+  font-family: "gabriela";
+  src: url("fonts/Gabriela-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "jf";
+  src: url("fonts/JacquesFrancois-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "stoke";
+  src: url("fonts/Stoke-Light.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "kurale";
+  src: url("fonts/Kurale-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "cu";
+  src: url("fonts/CormorantUpright-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "coustard";
+  src: url("fonts/Coustard-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "new";
+  src: url("fonts/LibreCaslonDisplay-Regular.ttf");
+}
+
+@media (max-width: 750px) {
+  .image-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .manga-cover {
+    margin: 0;
+
+  }
+
+  .content{
+    width: 100%;
+    min-width: 0;
+  }
+}
